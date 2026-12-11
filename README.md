@@ -44,7 +44,7 @@ Curated DACH & German developer reference for **mandatory B2B E-Rechnung (Wachst
   - **German USt-IdNr. (ISO 7064 Mod 11,10) & Live EU VIES Art. 138 Proof**: [`/vat/de`](https://compliance.bltech.tech/vat/de) · [`/vat/at`](https://compliance.bltech.tech/vat/at) · [`/vat/ch`](https://compliance.bltech.tech/vat/ch)
   - **ISO 20022 SEPA Credit Transfer `pain.001.001.03` / `.09` Generator & Pre-Flight Prüfer (Sparkasse, Deutsche Bank, DATEV, Qonto)**: [`POST /v1/generate/sepa-pain001`](https://compliance.bltech.tech/tools/sepa-pain001) · [`/de/sepa-xml-pruefer-pain001`](https://compliance.bltech.tech/de/sepa-xml-pruefer-pain001)
   - **DACH & EU Payment References (`de_leitweg`, `ch_qrr`, `iso_rf`, `be_ogm`)**: [`/tools/eu-payment-references`](https://compliance.bltech.tech/tools/eu-payment-references)
-  - **Ready-to-import n8n, Postman v2.1, Stripe/Node/Python & GitHub Actions kits**: [`usernamap/eu-b2b-compliance-mcp`](https://github.com/usernamap/eu-b2b-compliance-mcp)
+  - **Ready-to-import n8n, Postman v2.1, Stripe/Node/Python & GitHub Actions kits**: [`usernamap/eu-b2b-compliance-mcp`](https://github.com/usernamap/eu-b2b-compliance-mcp) · [Belgium Peppol 2026 Hub](https://github.com/usernamap/awesome-belgium-peppol-2026) · [France Factur-X 2026 Hub](https://github.com/usernamap/awesome-france-facturx-2026)
 
 ---
 
