@@ -70,3 +70,5 @@ curl -sS -X POST https://compliance.bltech.tech/v1/validate/payment-ref \
 
 ## License
 MIT
+
+- **XRechnung 3.0 & ZUGFeRD Online Viewer + ERP JSON Parser**: [XRechnung Viewer Online (XML & PDF/A-3 -> JSON / PDF)](https://compliance.bltech.tech/de/xrechnung-viewer-online)
