@@ -72,3 +72,5 @@ curl -sS -X POST https://compliance.bltech.tech/v1/validate/payment-ref \
 MIT
 
 - **XRechnung 3.0 & ZUGFeRD Online Viewer + ERP JSON Parser**: [XRechnung Viewer Online (XML & PDF/A-3 -> JSON / PDF)](https://compliance.bltech.tech/de/xrechnung-viewer-online)
+
+- **SEPA-Lastschrift XML ISO 20022 (`pain.008`) & Gläubiger-ID Prüfer (Mod-97)** : [SEPA-Lastschrift Generator & Prüfer DE](https://compliance.bltech.tech/de/sepa-lastschrift-xml-pain008) — EPC016-08 Gläubiger-ID, CORE/B2B Mandate (`MndtId`/`DtOfSgntr`) & `CtrlSum` (`POST /v1/generate/sepa-pain008` & `/v1/validate/sepa-pain008`).
