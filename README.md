@@ -76,3 +76,5 @@ MIT
 - **SEPA-Lastschrift XML ISO 20022 (`pain.008`) & Gläubiger-ID Prüfer (Mod-97)** : [SEPA-Lastschrift Generator & Prüfer DE](https://compliance.bltech.tech/de/sepa-lastschrift-xml-pain008) — EPC016-08 Gläubiger-ID, CORE/B2B Mandate (`MndtId`/`DtOfSgntr`) & `CtrlSum` (`POST /v1/generate/sepa-pain008` & `/v1/validate/sepa-pain008`).
 
 - **ISO 20022 Kontoauszug Parser (`camt.053` / `camt.054` für DATEV / Sparkasse / Bexio)** : [CAMT.053 Viewer & CSV/JSON Konverter DE](https://compliance.bltech.tech/de/camt053-viewer-online) — OPBD/CLBD Saldenparität & QRR/RF/OGM-Referenzprüfung (`POST /v1/parse/sepa-camt`).
+
+- **Stapel-Prüfer für E-Rechnungen & DATEV/ERP Buchhaltungs-CSV (6 EU-Formate)** : [E-Rechnung Stapel-Prüfer DE](https://compliance.bltech.tech/de/stapel-erechnung-pruefer) — Bestellreferenz `BT-13`, Summenkontrolle & Zero-Storage.
