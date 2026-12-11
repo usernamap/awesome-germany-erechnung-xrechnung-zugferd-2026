@@ -36,7 +36,8 @@ Curated DACH & German developer reference for **mandatory B2B E-Rechnung (Wachst
 - **[gflohr/e-invoice-eu](https://github.com/gflohr/e-invoice-eu)** (TypeScript) — EN 16931 / XRechnung XML generator.
 
 ### Hosted Stateless Edge API & Remote MCP (`0` Java JVM / `0` Headless Chrome / `0` Storage — DSGVO)
-- **[EU/DE/FR/BE B2B Compliance & E-Rechnung API (`compliance.bltech.tech` v2.2.0)](https://compliance.bltech.tech/)** — 100% deterministic, zero-LLM Cloudflare Edge API (`OpenAPI 3.1`), Remote MCP (`19` read-only tools at `/mcp`), and A2A v0.3 (`/a2a`) with verifiable SHA-256 / HMAC receipts:
+- **[EU/DE/FR/BE B2B Compliance & E-Rechnung API (`compliance.bltech.tech` v2.3.0)](https://compliance.bltech.tech/)** — 100% deterministic, zero-LLM Cloudflare Edge API (`OpenAPI 3.1`), Remote MCP (`20` read-only tools at `/mcp`), and A2A v0.3 (`/a2a`) with verifiable SHA-256 / HMAC receipts:
+  - **Bidirectional XRechnung 3.0 / Peppol UBL ↔ ZUGFeRD / Factur-X PDF/A-3 (+ Auto GiroCode SEPA QR) Converter**: [`/de/xrechnung-zu-zugferd-pdf`](https://compliance.bltech.tech/de/xrechnung-zu-zugferd-pdf) · [`POST /v1/convert/einvoice`](https://compliance.bltech.tech/tools/ubl-to-facturx)
   - **XRechnung 3.0 Generator & `BR-DE-1..21` Validator + Leitweg-ID (`BT-10`) Mod-97-10**: [`/de/xrechnung-3-validator-api`](https://compliance.bltech.tech/de/xrechnung-3-validator-api)
   - **ZUGFeRD 2.3 / Factur-X PDF/A-3 Converter (+ Embedded Scannable GiroCode Vector QR)**: [`/de/zugferd-facturx-api`](https://compliance.bltech.tech/de/zugferd-facturx-api) · [`POST /v1/embed/facturx-pdf`](https://compliance.bltech.tech/tools/pdf-to-facturx)
   - **GiroCode / EPC069-12 SEPA Payment QR Code Generator (ISO/IEC 18004 ECC-M Vector SVG)**: [`/de/girocode-epc-qr-api`](https://compliance.bltech.tech/de/girocode-epc-qr-api)
