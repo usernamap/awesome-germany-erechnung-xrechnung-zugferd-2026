@@ -36,6 +36,7 @@ Curated DACH & German developer reference for **mandatory B2B E-Rechnung (Wachst
 - **[gflohr/e-invoice-eu](https://github.com/gflohr/e-invoice-eu)** (TypeScript) — EN 16931 / XRechnung XML generator.
 
 ### Hosted Stateless Edge API & Remote MCP (`0` Java JVM / `0` Headless Chrome / `0` Storage — DSGVO)
+- **[IBAN & BIC Massenprüfung (CSV/Excel) + SEPA-Länder-Betrugsschutz](https://compliance.bltech.tech/de/iban-massenpruefung)** — Prüfen Sie Lieferanten-IBANs & BICs (ISO 13616 Mod-97 / ISO 9362), erkennen Sie Länderabweichungen (CEO-Fraud) vor dem SEPA-Zahllauf und exportieren Sie eine bereinigte CSV inkl. SHA-256-Prüfzertifikat.
 - **[EU/DE/FR/BE B2B Compliance & E-Rechnung API (`compliance.bltech.tech` v2.5.0)](https://compliance.bltech.tech/)** — 100% deterministic, zero-LLM Cloudflare Edge API (`OpenAPI 3.1`), Remote MCP (`22` read-only tools at `/mcp`), and A2A v0.3 (`/a2a`) with verifiable SHA-256 / HMAC receipts:
   - **1-Call E-Rechnung 2026 Pflicht- & Peppol-Check (`0–100` Score + Live VIES + OpenPeppol `9930`)**: [`/de/e-rechnung-check-2026`](https://compliance.bltech.tech/de/e-rechnung-check-2026) · [`POST /v1/readiness/einvoice-2026`](https://compliance.bltech.tech/tools/einvoice-readiness-2026)
   - **Bidirectional XRechnung 3.0 / Peppol UBL ↔ ZUGFeRD / Factur-X PDF/A-3 (+ Auto GiroCode SEPA QR) Converter**: [`/de/xrechnung-zu-zugferd-pdf`](https://compliance.bltech.tech/de/xrechnung-zu-zugferd-pdf) · [`POST /v1/convert/einvoice`](https://compliance.bltech.tech/tools/ubl-to-facturx)
