@@ -78,3 +78,9 @@ MIT
 - **ISO 20022 Kontoauszug Parser (`camt.053` / `camt.054` für DATEV / Sparkasse / Bexio)** : [CAMT.053 Viewer & CSV/JSON Konverter DE](https://compliance.bltech.tech/de/camt053-viewer-online) — OPBD/CLBD Saldenparität & QRR/RF/OGM-Referenzprüfung (`POST /v1/parse/sepa-camt`).
 
 - **Stapel-Prüfer für E-Rechnungen & DATEV/ERP Buchhaltungs-CSV (6 EU-Formate)** : [E-Rechnung Stapel-Prüfer DE](https://compliance.bltech.tech/de/stapel-erechnung-pruefer) — Bestellreferenz `BT-13`, Summenkontrolle & Zero-Storage.
+
+## CSV / Excel Stapel-Konverter (ZUGFeRD PDF/A-3, XRechnung 3.0 & SEPA-XML · v2.25.0)
+
+- **Excel / CSV Rechnungsliste -> ZUGFeRD PDF/A-3 (+ GiroCode EPC QR) / XRechnung 3.0 `.zip`-Archiv** : [CSV / Excel zu XRechnung & ZUGFeRD (.zip)](https://compliance.bltech.tech/de/csv-zu-xrechnung-zugferd) (inkl. `audit-manifest.csv` mit `SHA-256` Prüfsummen, 0 Datenspeicherung)
+- **Excel / CSV -> Bankfertiges SEPA-XML (`pain.001` & `pain.008`)** : [CSV / Excel zu SEPA-XML Konverter](https://compliance.bltech.tech/de/csv-zu-sepa-xml-konverter) (Sparkasse, DATEV, Deutsche Bank)
+- **Interaktiver REST API Runner (28 Endpoints)** : [Live API Playground](https://compliance.bltech.tech/docs/api)
