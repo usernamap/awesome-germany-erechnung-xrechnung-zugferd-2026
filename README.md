@@ -81,6 +81,7 @@ MIT
 
 ## CSV / Excel Stapel-Konverter (ZUGFeRD PDF/A-3, XRechnung 3.0 & SEPA-XML · v2.25.0)
 
+- **[XRechnung & ZUGFeRD XML als lesbares PDF anzeigen & als Hybrid-PDF/A-3B exportieren](https://compliance.bltech.tech/de/xrechnung-als-pdf-anzeigen)** — Sofortige visuelle A4-Rechnungsansicht für XRechnung 3.0, Peppol UBL, Factur-X/ZUGFeRD, ebInterface, FatturaPA, KSeF & Facturae inkl. 1-Klick-Download als Hybrid-PDF/A-3B mit GiroCode / EPC-QR.
 - **Excel / CSV Rechnungsliste -> ZUGFeRD PDF/A-3 (+ GiroCode EPC QR) / XRechnung 3.0 `.zip`-Archiv** : [CSV / Excel zu XRechnung & ZUGFeRD (.zip)](https://compliance.bltech.tech/de/csv-zu-xrechnung-zugferd) (inkl. `audit-manifest.csv` mit `SHA-256` Prüfsummen, 0 Datenspeicherung)
 - **Excel / CSV -> Bankfertiges SEPA-XML (`pain.001` & `pain.008`)** : [CSV / Excel zu SEPA-XML Konverter](https://compliance.bltech.tech/de/csv-zu-sepa-xml-konverter) (Sparkasse, DATEV, Deutsche Bank)
 - **Interaktiver REST API Runner (28 Endpoints)** : [Live API Playground](https://compliance.bltech.tech/docs/api)
